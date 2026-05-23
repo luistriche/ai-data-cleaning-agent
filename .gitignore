@@ -1,0 +1,4 @@
+.env
+sucursales_limpias/
+__pycache__/
+*.pyc
